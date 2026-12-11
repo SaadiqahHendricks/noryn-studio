@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" role="img" aria-labelledby="title desc">
+  <title id="title">Noryn Studio symbol</title>
+  <desc id="desc">The Noryn geometric N symbol with a gold accent.</desc>
+  <g transform="translate(-5 0)">
+    <path d="M128 128 H152 L208 206 V128 H228 V250 H204 L148 172 V250 H128 Z" fill="#111111"/>
+    <circle cx="252" cy="240" r="10" fill="#C7A46A"/>
+  </g>
+</svg>

@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html lang="en-ZA">
 <head>
+  <script>document.documentElement.classList.add("js");</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Selected digital projects and concepts from NORYN STUDIO — websites, applications and digital experiences designed with intention for independent people and brands.">
@@ -51,22 +52,44 @@
 </head>
 
 <body id="top">
+  <!-- Short, one-time studio opening. The homepage remains the site's index.html. -->
+  <div class="noryn-intro" data-noryn-intro aria-hidden="true">
+    <div class="noryn-intro-center">
+      <svg class="noryn-intro-mark" viewBox="0 0 380 380" role="img" aria-label="Noryn Studio symbol">
+        <circle class="noryn-intro-ring" cx="190" cy="190" r="152" />
+        <g transform="translate(-5 0)">
+          <path class="noryn-intro-symbol-path" d="M128 128 H152 L208 206 V128 H228 V250 H204 L148 172 V250 H128 Z" />
+          <circle class="noryn-intro-dot" cx="252" cy="240" r="10" />
+        </g>
+      </svg>
+      <div class="noryn-intro-wordmark" aria-label="Noryn Studio">
+        <span class="noryn-intro-name">NORYN</span>
+        <span class="noryn-intro-studio">STUDIO</span>
+      </div>
+    </div>
+    <button class="noryn-intro-skip" type="button" data-noryn-skip>SKIP INTRO <span aria-hidden="true">↗</span></button>
+  </div>
+
 <header class="site-header">
-  <a class="brand" href="/">
-    <span class="brand-name">NORYN<span class="brand-dot">.</span></span>
-    <span class="brand-sub">STUDIO</span>
+  <a class="brand" href="/" aria-label="Noryn Studio home">
+    <img class="brand-mark" src="assets/images/noryn-symbol.svg" alt="" width="44" height="44">
+    <span class="brand-wordmark"><span>NORYN</span><small>STUDIO</small></span>
   </a>
-
-  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-    <span></span><span></span>
-  </button>
-
-  <nav class="main-nav">
-    <a href="/">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a class="active" href="work.html">Work</a>
-    <a class="nav-cta" href="contact.html">Start a project <span>↗</span></a>
+  <div class="header-actions">
+    <a class="header-contact" href="contact.html">LET'S TALK <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+      <span class="menu-toggle-label">MENU</span><span class="menu-toggle-icon"><i></i><i></i></span>
+    </button>
+  </div>
+  <nav class="main-nav" id="site-navigation" aria-label="Main navigation" aria-hidden="true">
+    <div class="menu-topline"><span>THE NORYN STUDIO INDEX</span><span>INDEPENDENT / DIGITAL / CREATIVE</span></div>
+    <div class="menu-content">
+      <div class="menu-links"><a class="menu-link " href="/"><span class="menu-link-number">01</span><span>Home</span><span class="menu-link-arrow">↗</span></a><a class="menu-link " href="about.html"><span class="menu-link-number">02</span><span>About</span><span class="menu-link-arrow">↗</span></a><a class="menu-link " href="services.html"><span class="menu-link-number">03</span><span>Services</span><span class="menu-link-arrow">↗</span></a><a class="menu-link active" href="work.html"><span class="menu-link-number">04</span><span>Work</span><span class="menu-link-arrow">↗</span></a>
+        <a class="menu-link menu-link-contact" href="contact.html"><span class="menu-link-number">05</span><span>Start a project</span><span class="menu-link-arrow">↗</span></a>
+      </div>
+      <div class="menu-aside"><p>GOOD IDEAS DESERVE<br>A DISTINCTIVE DIGITAL HOME.</p><a href="mailto:studionoryn@gmail.com">STUDIONORYN@GMAIL.COM ↗</a><a href="https://www.instagram.com/noryn_studio/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a></div>
+    </div>
+    <div class="menu-bottomline"><span>NORYN STUDIO</span><span>BASED IN SOUTH AFRICA · WORKING EVERYWHERE</span></div>
   </nav>
 </header>
 
@@ -74,42 +97,20 @@
   <section class="page-hero">
     <p class="eyebrow"><span class="eyebrow-line"></span> 01 / SELECTED WORK</p>
     <h1>Ideas brought<br>to <em>life.</em></h1>
-    <p class="page-lead">A growing collection of website concepts, creative ideas and digital projects as we continue developing our work and exploring what's possible.</p>
+    <p class="page-lead">A considered collection of digital projects and ideas. This space will grow as new work takes shape.</p>
   </section>
 
   <section class="work-grid section-pad">
-
-    <article class="work-project">
-      <div class="project-image">
-        <img src="assets/TonsorProject.png" alt="Tonsor website project screenshot">
-      </div>
-
-      <div class="project-meta">
-        <span>01 / WEBSITE CONCEPT</span>
-        <span>BOOKING EXPERIENCE</span>
-      </div>
-
-      <h2>TONSOR <span>—</span> Barber & booking experience</h2>
-      <p>A website concept for a modern barber brand, exploring how service information, visual design and a simple booking journey could come together.</p>
-      <span class="project-status">PORTFOLIO CONCEPT · IN DEVELOPMENT</span>
-    </article>
-
     <article class="work-project work-placeholder">
       <div class="placeholder-art">
-        <span>N.</span>
-        <small>YOUR NEXT PROJECT<br>COULD BE HERE</small>
+        <div class="placeholder-composition"><span class="placeholder-window"></span><span class="placeholder-phone"></span><b>N.</b></div>
+        <small>THE NEXT IDEA<br>TAKES SHAPE HERE</small>
       </div>
-
-      <div class="project-meta">
-        <span>02 / OPEN SLOT</span>
-        <span>YOUR STORY</span>
-      </div>
-
+      <div class="project-meta"><span>01 / OPEN SLOT</span><span>YOUR STORY</span></div>
       <h2>A space for your idea.</h2>
-      <p>We're still growing our portfolio and exploring new ideas. We'd love to work on something with you.</p>
+      <p>We're growing our portfolio and making room for thoughtful digital projects. We'd love to create something with you.</p>
       <a class="text-link dark-link" href="contact.html">Work with us ↗</a>
     </article>
-
   </section>
 
   <section class="closing-cta">
@@ -120,24 +121,15 @@
 </main>
 
 <footer class="footer">
-  <a class="brand footer-brand" href="/">
-    <span class="brand-name">NORYN<span class="brand-dot">.</span></span>
-    <span class="brand-sub">STUDIO</span>
-  </a>
-
-  <p>Digital experiences,<br>thoughtfully made.</p>
-
-  <div class="footer-links">
-    <a href="mailto:studionoryn@gmail.com">Email us ↗</a>
-    <a href="https://www.instagram.com/noryn_studio/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-    <a href="services.html">Our services ↗</a>
+  <div class="footer-main">
+    <a class="brand footer-brand" href="/" aria-label="Noryn Studio home">
+      <img class="brand-mark" src="assets/images/noryn-symbol.svg" alt="" width="44" height="44">
+      <span class="brand-wordmark"><span>NORYN</span><small>STUDIO</small></span>
+    </a>
+    <p class="footer-note">Digital experiences,<br>thoughtfully made.</p>
+    <div class="footer-links"><span class="footer-label">SAY HELLO</span><a href="mailto:studionoryn@gmail.com">Email us ↗</a><a href="https://www.instagram.com/noryn_studio/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="contact.html">Start a project ↗</a></div>
   </div>
-
-  <div class="footer-bottom">
-    <span>© 2026 NORYN STUDIO</span>
-    <span>INDEPENDENT BY NATURE. THOUGHTFUL BY DESIGN.</span>
-    <a href="#">BACK TO TOP ↑</a>
-  </div>
+  <div class="footer-bottom"><span>© 2026 NORYN STUDIO</span><span>INDEPENDENT BY NATURE. THOUGHTFUL BY DESIGN.</span><a href="#top">BACK TO TOP ↑</a></div>
 </footer>
 
 </body>

@@ -2,6 +2,7 @@
 <html lang="en-ZA">
 
 <head>
+  <script>document.documentElement.classList.add("js");</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#111111">
@@ -13,9 +14,28 @@
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <script defer src="assets/js/main.js"></script>
 </head>
 
 <body id="top">
+  <!-- Short, one-time studio opening. The homepage remains the site's index.html. -->
+  <div class="noryn-intro" data-noryn-intro aria-hidden="true">
+    <div class="noryn-intro-center">
+      <svg class="noryn-intro-mark" viewBox="0 0 380 380" role="img" aria-label="Noryn Studio symbol">
+        <circle class="noryn-intro-ring" cx="190" cy="190" r="152" />
+        <g transform="translate(-5 0)">
+          <path class="noryn-intro-symbol-path" d="M128 128 H152 L208 206 V128 H228 V250 H204 L148 172 V250 H128 Z" />
+          <circle class="noryn-intro-dot" cx="252" cy="240" r="10" />
+        </g>
+      </svg>
+      <div class="noryn-intro-wordmark" aria-label="Noryn Studio">
+        <span class="noryn-intro-name">NORYN</span>
+        <span class="noryn-intro-studio">STUDIO</span>
+      </div>
+    </div>
+    <button class="noryn-intro-skip" type="button" data-noryn-skip>SKIP INTRO <span aria-hidden="true">↗</span></button>
+  </div>
+
     <main class="success-page"><a class="brand" href="/"><span class="brand-name">NORYN<span
                     class="brand-dot">.</span></span><span class="brand-sub">STUDIO</span></a>
         <p class="eyebrow">ENQUIRY RECEIVED · THANK YOU</p>
